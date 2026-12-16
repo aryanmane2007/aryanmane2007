@@ -139,7 +139,7 @@ An AI-based concept for voice authenticity and fraud detection.
 
 `Python` `Audio Processing` `AI`
 
-<a href="https://aryanmane2007.github.io/web/voice-rakshak.html">
+<a href="https://aryanmane2007.github.io/web/voicerakshak.html">
   <img src="https://img.shields.io/badge/MORE%20INFO-EXPLORE%20PROJECT-00CFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="More Info - Voice Rakshak"/>
 </a>
 
