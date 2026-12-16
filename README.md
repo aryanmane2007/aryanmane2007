@@ -87,31 +87,9 @@ AI-powered plant disease diagnosis and farmer assistance.
 
 `Python` `FastAPI` `MySQL` `Gemini API`
 
-<details>
-<summary><strong>MORE INFO ↗</strong></summary>
-
-### Project Overview
-
-An AI-based system designed to help farmers identify plant diseases and access useful agricultural guidance.
-
-### Key Features
-
-- Plant disease identification using images.
-- AI-powered question answering.
-- Multilingual assistance.
-- Treatment and prevention recommendations.
-- Farmer-focused agricultural support.
-
-### Technology Stack
-
-`Python` `FastAPI` `MySQL` `Gemini API` `ResNet18`
-
-### My Contribution
-
-Backend development, API integration, training and testing support, and frontend coordination.
-
-</details>
-
+<a href="https://aryanmane2007.github.io/web/swarna.html">
+  <img src="https://img.shields.io/badge/MORE%20INFO-EXPLORE%20PROJECT-00CFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="More Info - Swarna"/>
+</a>
 
 </td>
 
@@ -127,27 +105,9 @@ An intelligent verification layer designed to prevent unsafe AI agent actions.
 
 `AI` `NLP` `Python` `Agent Safety`
 
-<details>
-<summary><strong>MORE INFO ↗</strong></summary>
-
-### Project Overview
-
-An AI agent verification and safety system that checks user intent, the agent's understanding, and its proposed actions before execution.
-
-### Key Features
-
-- User intent verification.
-- Proposed action validation.
-- Evidence-based decision checking.
-- ALLOW, BLOCK and REVIEW decisions.
-- English, Hindi and Marathi support.
-
-### Technology
-
-`Python` `NLP` `AI` `Agent Verification`
-
-</details>
-
+<a href="https://aryanmane2007.github.io/web/zerogo.html">
+  <img src="https://img.shields.io/badge/MORE%20INFO-EXPLORE%20PROJECT-00CFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="More Info - ZEROGO"/>
+</a>
 
 </td>
 </tr>
@@ -163,27 +123,9 @@ An intelligent climate and geospatial system for disaster resilience and environ
 
 `AI` `Geospatial Data` `Climate`
 
-<details>
-<summary><strong>MORE INFO ↗</strong></summary>
-
-### Project Overview
-
-An AI-powered digital twin of India's climate and environment that explores geospatial intelligence for disaster awareness and water-resource planning.
-
-### Key Features
-
-- Climate and environmental data visualization.
-- Impacted-area identification.
-- Disaster evacuation route simulation.
-- Water-resource planning.
-- Geospatial intelligence.
-
-### Technology
-
-`AI` `Geospatial Data` `Climate Data` `Mapping`
-
-</details>
-
+<a href="https://aryanmane2007.github.io/web/prithvinet.html">
+  <img src="https://img.shields.io/badge/MORE%20INFO-EXPLORE%20PROJECT-00CFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="More Info - PrithviNet AI"/>
+</a>
 
 </td>
 
@@ -197,27 +139,9 @@ An AI-based concept for voice authenticity and fraud detection.
 
 `Python` `Audio Processing` `AI`
 
-<details>
-<summary><strong>MORE INFO ↗</strong></summary>
-
-### Project Overview
-
-An AI-based voice security system designed to identify potentially fraudulent, replayed or manipulated voice recordings.
-
-### Key Features
-
-- AI-generated voice detection.
-- Voice authenticity analysis.
-- Replay detection.
-- Voice manipulation detection.
-- Suspicious audio pattern analysis.
-
-### Technology
-
-`Python` `Audio Processing` `Deep Learning` `AI`
-
-</details>
-
+<a href="https://aryanmane2007.github.io/web/voice-rakshak.html">
+  <img src="https://img.shields.io/badge/MORE%20INFO-EXPLORE%20PROJECT-00CFFF?style=for-the-badge&logo=googlechrome&logoColor=black" alt="More Info - Voice Rakshak"/>
+</a>
 
 </td>
 </tr>
@@ -225,7 +149,7 @@ An AI-based voice security system designed to identify potentially fraudulent, r
 
 <div align="center">
 
-[![Explore Projects](https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-00CFFF?style=for-the-badge&logo=github&logoColor=black)](YOUR_ALL_PROJECTS_URL)
+[![Explore Projects](https://img.shields.io/badge/EXPLORE-ALL%20PROJECTS-00CFFF?style=for-the-badge&logo=github&logoColor=black)](https://aryanmane2007.github.io/web/)
 
 *More projects and experiments coming soon...*
 
